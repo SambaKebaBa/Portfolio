@@ -234,6 +234,7 @@ const gallery: Gallery = {
   title: `Galerie – ${person.name}`,
   description: `Aperçus de rapports par ${person.name}`,
   images: [
+    { src: "/Portfolio/projects/pebble-pine-croissance-rendement/cover.png", alt: "Pebble & Pine : transformer la croissance en rendement", orientation: "horizontal" },
     { src: "/Portfolio/projects/monster-under-the-bed-moved/cover.png", alt: "The Monster Under the Bed Didn't Leave. It Moved.", orientation: "horizontal" },
     { src: "/Portfolio/projects/douzieme-homme-jouer-a-domicile/cover.png", alt: "Le douzième homme : jouer à domicile vaut-il encore quelque chose ?", orientation: "horizontal" },
     { src: "/Portfolio/projects/premier-league-2025-26-saison/cover.png", alt: "Premier League 2025/26 : la saison en détail", orientation: "horizontal" },
