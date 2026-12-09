@@ -45,14 +45,14 @@ const home: Home = {
     display: true,
     title: (
       <Row gap="12" vertical="center">
-        <strong className="ml-4">Premier League 2025/26</strong>{" "}
+        <strong className="ml-4">Second Earth</strong>{" "}
         <Line background="brand-alpha-strong" vert height="20" />
         <Text marginRight="4" onBackground="brand-medium">
           Rapport en vedette
         </Text>
       </Row>
     ),
-    href: "/work/premier-league-2025-26-saison",
+    href: "/work/second-earth-telescope",
   },
   subline: (
     <>
@@ -234,6 +234,7 @@ const gallery: Gallery = {
   title: `Galerie – ${person.name}`,
   description: `Aperçus de rapports par ${person.name}`,
   images: [
+    { src: "/Portfolio/projects/second-earth-telescope/cover.png", alt: "Second Earth : où pointer le télescope en premier ?", orientation: "horizontal" },
     { src: "/Portfolio/projects/pebble-pine-croissance-rendement/cover.png", alt: "Pebble & Pine : transformer la croissance en rendement", orientation: "horizontal" },
     { src: "/Portfolio/projects/monster-under-the-bed-moved/cover.png", alt: "The Monster Under the Bed Didn't Leave. It Moved.", orientation: "horizontal" },
     { src: "/Portfolio/projects/douzieme-homme-jouer-a-domicile/cover.png", alt: "Le douzième homme : jouer à domicile vaut-il encore quelque chose ?", orientation: "horizontal" },
